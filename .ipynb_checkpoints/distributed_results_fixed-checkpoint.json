@@ -1,0 +1,10 @@
+{
+    "method": "Distributed (3 workers)",
+    "final_test_accuracy": 71.89,
+    "total_training_time": 180.5439293384552,
+    "total_communication_mb": 67.09098815917969,
+    "avg_comm_per_epoch_mb": 6.709098815917969,
+    "compression_ratio": 1.0,
+    "num_epochs": 10,
+    "num_workers": 3
+}
