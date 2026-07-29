@@ -1,1 +1,15 @@
-/data/
+data/
+03_quantization/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+checkpoints/
+*.pth
+*.pt
+
+.venv/
+venv/
+.env

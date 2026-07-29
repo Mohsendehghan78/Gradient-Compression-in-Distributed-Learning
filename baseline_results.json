@@ -1,9 +1,0 @@
-{
-    "method": "Baseline (No Distribution)",
-    "final_test_accuracy": 76.51,
-    "total_training_time": 246.8044216632843,
-    "gradient_size_mb": 2.2363662719726562,
-    "compression_ratio": 1.0,
-    "num_epochs": 10,
-    "communication_time": 0
-}
